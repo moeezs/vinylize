@@ -81,7 +81,7 @@ export default function InfoPanel() {
     >
       <div className="absolute top-6 left-8 z-50 flex flex-col items-start text-left select-none">
         <motion.span
-          className="text-white text-xl font-bold tracking-wide"
+          className="text-amber-900 text-xl font-bold tracking-wide"
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: 0.2, duration: 0.5 }}
@@ -89,7 +89,7 @@ export default function InfoPanel() {
           vinylize
         </motion.span>
         <motion.span
-          className="text-white/70 text-sm"
+          className="text-amber-900/70 text-sm"
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: 0.4, duration: 0.5 }}
@@ -98,7 +98,7 @@ export default function InfoPanel() {
             <Link
               href="https://scatter.moeezs.com"
               target="_blank"
-              className="underline text-white/70 text-sm hover:text-white/90 transition-colors"
+              className="underline text-amber-900/70 text-sm hover:text-amber-900/90 transition-colors"
             >
               scatter
             </Link>
@@ -108,7 +108,7 @@ export default function InfoPanel() {
 
       <motion.button
         onClick={() => setIsOpen(true)}
-        className="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-full backdrop-blur-md bg-white/10 border border-white/20 hover:bg-white/20 transition-all duration-300 flex items-center justify-center group shadow-lg"
+        className="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-full backdrop-blur-md bg-amber-900/10 border border-amber-900/20 hover:bg-amber-900/20 transition-all duration-300 flex items-center justify-center group shadow-lg"
         style={{
           backdropFilter: 'blur(20px) saturate(180%)',
           WebkitBackdropFilter: 'blur(20px) saturate(180%)',
@@ -191,7 +191,7 @@ export default function InfoPanel() {
                     typeof item === 'string' ? (
                       <p key={idx} className="text-white/80 leading-relaxed">{item}</p>
                     ) : (
-                      <span key={idx}>{item}</span>
+                      <span key={idx} className="text-white/80 leading-relaxed">{item}</span>
                     )
                   )}
                 </div>
